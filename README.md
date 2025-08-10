@@ -68,9 +68,4 @@ This project is open source and free to use.
 **Email:** [amirmallaei@gmail.com](mailto:amirmallaei@gmail.com)
 **Date:** 2025
 
-```
 
----
-
-Would you like me to generate a version with more technical details or tailored for GitHub?
-```
